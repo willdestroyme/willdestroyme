@@ -1,13 +1,17 @@
-<div id="header" align="center">
-  <img src="https://files.catbox.moe/xpv77f.jpg" 
-width="500"/>
-<br><br>
-<a
-href="https://guns.lol/willdestroyme">guns</a>
-&nbsp;|&nbsp;
-<a
-href="https://colormytree.me/2026/01KBJ60J17R2E3XPNZRCNYYP1C">🎄</a>
-&nbsp;|&nbsp;
-<a
-href="https://razorcool.atabook.org/">ata</a>
-</div>
+
+<p align="center">
+  <img src="https://files.catbox.moe/zwgnal.jpg" width="75%">
+</p>
+
+<h1 align="center">
+  <span style="color:#FF69B4;">⏔⏔⏔ Welcome to my profile! ⏔⏔⏔</span>
+</h1>
+
+<img src="https://files.catbox.moe/jlj2eb.png" align="right" width="400">
+
+
+
+- My interests:
+- My favorite games:
+- Currently learning:
+
