@@ -9,13 +9,10 @@
 
 <img src="https://files.catbox.moe/jlj2eb.png" align="right" width="400">
 
-<p align="center">
-  <span style="color:#FF69B4;">Marry me</span><br>
-  <span style="color:#FF69B4;">Danya</span><br>
-  <span style="color:#FF69B4;">16</span><br>
-  <span style="color:#FF69B4;">DNI base</span>
-</p>
-
+ 
+ㅤ⏔⏔⏔ 𝑫𝒂𝒏𝒚𝒂  
+   𝟏𝟔  
+ DNI base
 
 
 <a
