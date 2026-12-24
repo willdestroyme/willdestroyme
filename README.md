@@ -24,3 +24,7 @@ href="https://colormytree.me/2026/01KBJ60J17R2E3XPNZRCNYYP1C">🎄</a>
 <a
 href="https://razorcool.atabook.org/">ata</a>
 </div>
+<p align="center">
+  <img src="https://files.catbox.moe/989g33.jpg" width="100%" alt="Footer banner">
+</p>
+cr @Bunz2Bunnies @izejiyeo
